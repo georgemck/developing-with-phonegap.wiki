@@ -1,0 +1,49 @@
+<b><font size="2">1. Install Node&nbsp;</font></b>
+<div>
+<ul><li><span style="line-height:1.5;background-color:transparent"><font size="2">On Windows&nbsp;</font></span></li>
+<ul><li><a href="https://nodejs.org/en/download" style="font-size: small; line-height: 1.5; background-color: transparent;">https://nodejs.org/en/download</a><span style="font-size: small; line-height: 1.5; background-color: transparent;">&nbsp;</span></li></ul>
+<li><span style="line-height:1.5;background-color:transparent"><font size="2">On Mac and Ubuntu, use Node Version Manager (NVM)&nbsp;</font></span></li>
+<ul><li><a href="https://github.com/creationix/nvm" style="font-size: small; line-height: 1.5; background-color: transparent;">https://github.com/creationix/nvm</a><span style="font-size: small; line-height: 1.5; background-color: transparent;">&nbsp;</span></li></ul>
+<li><span style="line-height:1.5;background-color:transparent"><font size="2">Test installation&nbsp;</font></span></li>
+<ul><li><i style="font-size: small; line-height: 1.5; background-color: transparent;">node -v&nbsp;</i></li>
+<li><span style="line-height:1.5;background-color:transparent"><font size="2"><i>npm -v&nbsp;</i></font></span></li></ul></ul>
+</div>
+<div><b><font size="2"><br>
+</font></b></div>
+<div><b><font size="2">2. Install Adobe PhoneGap&nbsp;<br>
+<br>
+</font></b></div>
+<div>
+<ul><li><span style="line-height:1.5;background-color:transparent"><font size="2"><i>npm install -g phonegap</i>&nbsp;<br>
+<br>
+</font></span></li>
+<li><span style="line-height:1.5;background-color:transparent"><font size="2"><i>phonegap -v&nbsp;</i></font></span></li></ul>
+</div>
+<div><font size="2"><b><br>
+</b></font></div>
+<div><font size="2"><b>3. Install Apache Cordova</b><b style="line-height:1.5;background-color:transparent">&nbsp;<br>
+<br>
+</b></font></div>
+<div>
+<ul><li><span style="line-height:1.5;background-color:transparent"><font size="2"><i>npm install -g cordova</i>&nbsp;<br>
+<br>
+</font></span></li>
+<li><span style="line-height:1.5;background-color:transparent"><font size="2"><i>cordova -v</i>&nbsp;</font></span></li></ul>
+</div>
+<div><b><font size="2"><br>
+</font></b></div>
+<div><b><font size="2">4. Install Git<br>
+&nbsp;</font></b></div>
+<div>
+<ul><li><span style="line-height:1.5;background-color:transparent"><font size="2"><a href="https://git-scm.com/downloads">https://git-scm.com/downloads</a>&nbsp;<br>
+<br>
+</font></span></li>
+<li><span style="line-height:1.5;background-color:transparent"><font size="2"><i>git --version</i></font></span></li></ul>
+<div><br>
+</div>
+</div>
+<div><br>
+</div>
+<div><font size="1"><b><br>
+</b></font></div>
+<div><font size="1"><b>note: italicized text is for use in the terminal or command line</b></font></div>
