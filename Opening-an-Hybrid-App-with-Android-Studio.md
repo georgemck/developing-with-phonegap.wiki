@@ -17,7 +17,7 @@
 4. Run app<br>
 </b></div>
 <div style="margin: 0px 0px 0px 40px; border: none; padding: 0px;">
-<ul><li></li>
+<ul>
 <li>from the application menu, select Run and select Run Android</li>
 <ul><li><span style="line-height: 1.5; background-color: transparent;">attach an Android device (recommend)</span></li></ul>
 <ul><li>launch emulator for Android virtual device<span style="font-weight: bold;">&nbsp;</span></li></ul></ul>
