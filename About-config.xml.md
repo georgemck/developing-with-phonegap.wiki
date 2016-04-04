@@ -1,0 +1,8 @@
+<div style="margin: 0px 0px 0px 40px; border: none; padding: 0px;">
+<ul><li><span style="line-height: 1.5; background-color: transparent;">Controls the application name, id, author, email, logos, and other information for the PhoneGap Build service</span></li>
+<li><span style="line-height: 1.5; background-color: transparent;">Maps settings to an Android project's manifest file and to an iOS project's plist file</span></li>
+<li><span style="line-height: 1.5; background-color: transparent;">Is not the same as the one inside of a platform's project directory</span></li>
+<li><span style="line-height: 1.5; background-color: transparent;">Is optional today but may be required in the future, so it is strongly recommended</span><span style="line-height: 1.5; background-color: transparent;">&nbsp;&nbsp;</span></li>
+<li><span style="line-height: 1.5; background-color: transparent;">Check out ConfiGAP to generate one&nbsp;</span><span style="line-height: 1.5; background-color: transparent;"><a href="http://www.google.com/url?q=http%3A%2F%2Fconfigap.com&amp;sa=D&amp;sntz=1&amp;usg=AFrqEzeQAwr1SSJWjyaJminqahT9gKl25w"><font color="#0000ff">http://configap.com</font></a></span></li>
+<li><span style="line-height: 1.5; background-color: transparent;">More details in the docs at&nbsp;</span><a href="http://www.google.com/url?q=http%3A%2F%2Fdocs.build.phonegap.com%2Fen_US%2Fconfiguring_basics.md.html&amp;sa=D&amp;sntz=1&amp;usg=AFrqEzdET03L6l9TCRetS8cHTbmhl0L23w" style="line-height: 1.5; background-color: transparent;"><font color="#0000ff">http://docs.build.phonegap.com/en_US/configuring_basics.md.html</font></a></li></ul>
+</div>
