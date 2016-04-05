@@ -9,12 +9,12 @@
 <div style="margin: 0px 0px 0px 40px; border: none; padding: 0px;">
 <div><i style="line-height: 1.5; background-color: transparent;">&nbsp; &nbsp;mkdir&nbsp;</i><i style="line-height: 1.5; background-color: transparent;">/path/to/project/folder</i><i style="line-height: 1.5; background-color: transparent;"><br>
 &nbsp; &nbsp;cd /path/to/project/folder</i><i style="line-height: 1.5; background-color: transparent;">&nbsp;(for example)</i><i style="line-height: 1.5; background-color: transparent;"><br>
-&nbsp; &nbsp;<font color="#ff0000">mkdir&nbsp;</font></i><font color="#ff0000"><i style="line-height: 1.5; background-color: transparent;">/var/www/html/workspaces-training/UCLA/workshop</i><i style="line-height: 1.5; background-color: transparent;">&nbsp;</i></font></div>
-<div><i style="line-height: 1.5; background-color: transparent;"><font color="#ff0000">&nbsp; &nbsp;cd&nbsp;</font></i><i style="line-height: 1.5; background-color: transparent;"><font color="#ff0000">/var/www/html/workspaces-training/UCLA/workshop</font></i></div>
+&nbsp; &nbsp;<font color="#ff0000">mkdir&nbsp;</font></i><font color="#ff0000"><i style="line-height: 1.5; background-color: transparent;">/var/www/html/workspaces-training/workshop</i><i style="line-height: 1.5; background-color: transparent;">&nbsp;</i></font></div>
+<div><i style="line-height: 1.5; background-color: transparent;"><font color="#ff0000">&nbsp; &nbsp;cd&nbsp;</font></i><i style="line-height: 1.5; background-color: transparent;"><font color="#ff0000">/var/www/html/workspaces-training/workshop</font></i></div>
 <div><b style="line-height: 1.5; background-color: transparent;"><br>
 </b></div>
 <div><b style="line-height: 1.5; background-color: transparent;">3. Create PhoneGap project</b></div>
-<div><i style="line-height: 1.5; background-color: transparent;">&nbsp; &nbsp;<font color="#ff0000">phonegap create PhoneGapDay edu.ucla.phonegapday --name UCLA-PhoneGap&nbsp;</font></i></div>
+<div><i style="line-height: 1.5; background-color: transparent;">&nbsp; &nbsp;<font color="#ff0000">phonegap create PhoneGapDay edu.ucla.phonegapday --name My-PhoneGap&nbsp;</font></i></div>
 </div>
 <div style="margin: 0px 0px 0px 40px; border: none; padding: 0px;"><span style="line-height: 1.5; background-color: transparent;"><font color="#ff0000">&nbsp; &nbsp;</font></span><span style="background-color: transparent;">creates PhoneGap project and sets its name and application id, otherwise defaults to Hello World settings</span></div>
 <div style="margin: 0px 0px 0px 40px; border: none; padding: 0px;">
