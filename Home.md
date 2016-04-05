@@ -1,3 +1,3 @@
-Welcome to the developing with PhoneGap Wiki!
+Welcome to the Developing with PhoneGap Wiki!
 
 
