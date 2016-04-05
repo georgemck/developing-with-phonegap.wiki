@@ -14,7 +14,7 @@
 <div><b style="line-height: 1.5; background-color: transparent;"><br>
 </b></div>
 <div><b style="line-height: 1.5; background-color: transparent;">3. Create PhoneGap project</b></div>
-<div><i style="line-height: 1.5; background-color: transparent;">&nbsp; &nbsp;<font color="#ff0000">phonegap create PhoneGapDay edu.ucla.phonegapday --name My-PhoneGap&nbsp;</font></i></div>
+<div><i style="line-height: 1.5; background-color: transparent;">&nbsp; &nbsp;<font color="#ff0000">phonegap create PhoneGapDay org.laphonegap.phonegapday --name My-PhoneGap&nbsp;</font></i></div>
 </div>
 <div style="margin: 0px 0px 0px 40px; border: none; padding: 0px;"><span style="line-height: 1.5; background-color: transparent;"><font color="#ff0000">&nbsp; &nbsp;</font></span><span style="background-color: transparent;">creates PhoneGap project and sets its name and application id, otherwise defaults to Hello World settings</span></div>
 <div style="margin: 0px 0px 0px 40px; border: none; padding: 0px;">
