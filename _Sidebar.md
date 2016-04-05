@@ -17,7 +17,7 @@
 
 
 
-**Hybrid Builds**
+**HYBRID / NATIVE APP BUILDS**
 
 [Android Setup](https://github.com/georgemck/developing-with-phonegap/wiki/Android-Setup)
 
@@ -30,7 +30,7 @@
 [Opening with Xcode](https://github.com/georgemck/developing-with-phonegap/wiki/Opening-an-Hybrid-App-with-Xcode)
 
 
-**Making Hybrid Apps**
+**ABOUT MAKING HYBRID APPS**
 
 [JS App Architecture](https://github.com/georgemck/developing-with-phonegap/wiki/JS-App-Architecture)
 
@@ -43,11 +43,11 @@
 [Debugging an App II](https://github.com/georgemck/developing-with-phonegap/wiki/Debugging-an-App-II)
 
 
-**Useful Resources**
+**USEFUL RESOURCES**
 
 [Web links](https://github.com/georgemck/developing-with-phonegap/wiki/Useful-Resources)
 
 
-**Intel Crosswalk Project**
+**INTEL CROSSWALK PROJECT**
 
 [Embedded Browser](https://github.com/georgemck/developing-with-phonegap/wiki/Intel-Crosswalk-Project)
