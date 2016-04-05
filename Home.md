@@ -1,4 +1,5 @@
-Welcome to the Developing with PhoneGap Wiki!
+This compilation of resources provides all the information you need to develop native applications with the hybrid, cross-platform mobile app development framework, PhoneGap by Adobe. PhoneGap is a distribution of the open-source Cordova project housed under the Apache Software Foundation.
+
 
 
 **SOFTWARE TOOLS**
