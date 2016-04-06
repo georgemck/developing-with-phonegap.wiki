@@ -21,7 +21,7 @@
 </span><a href="https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Ftimkim%2Fphonegap-day-workshop-app-submission%2Fwiki&amp;sa=D&amp;sntz=1&amp;usg=AFrqEzfA4AaizAB7Af8PFvpK1MWYwLSfSA"><font color="#0000ff">https://github.com/timkim/phonegap-day-workshop-app-submission/wiki</font></a></font></li></ul>
 </div>
 <div>
-<ul><li><font size="2"><b>PhoneGap Essentials by Garth&nbsp;Braithwaite&nbsp;<br>
+<ul><li><font size="2"><b>PhoneGap Essentials by Garth&nbsp;Braithwaite<br>
 </b></font><a href="https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fgarthdb%2Fphonegap-day-workshop-beginner%2Fwiki&amp;sa=D&amp;sntz=1&amp;usg=AFrqEzf_R_gy2_6ZPDDFI_V3ctbZd51RiQ" style="line-height: 1.5; background-color: transparent;"><font color="#0000ff" size="2">https://github.com/garthdb/phonegap-day-workshop-beginner/wiki</font></a></li></ul>
 <ul><li><b style="line-height: 1.5; font-size: small; background-color: transparent;">Learning Ionic by Terence Carroll<br>
 </b><font color="#0000ff" style="font-size: small; line-height: 1.5; background-color: transparent;"><a href="http://www.google.com/url?q=http%3A%2F%2Fthack.github.io%2Fangularu-present&amp;sa=D&amp;sntz=1&amp;usg=AFrqEzdj4u70arfSyJselKeXSrthBxbC3g" style="line-height: 1.5; background-color: transparent;">http://thack.github.io/angularu-present</a><br>
