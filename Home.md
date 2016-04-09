@@ -2,14 +2,14 @@ This compilation of resources provides all the information you need to develop n
 
 
 
-**SOFTWARE TOOLS**
+**I. SOFTWARE TOOLS**
 
 [Desktop Software Installation](https://github.com/georgemck/developing-with-phonegap/wiki/Desktop-Software-Installation)
 
 [Mobile Software Installation](https://github.com/georgemck/developing-with-phonegap/wiki/Mobile-Software-Installation)
 
 
-**PHONEGAP BUILD APPS**
+**II. PHONEGAP BUILD APPS**
 
 [HTML5 Single Page Applications](https://github.com/georgemck/developing-with-phonegap/wiki/HTML5-Single-Page-Applications)
 
@@ -21,7 +21,7 @@ This compilation of resources provides all the information you need to develop n
 
 
 
-**HYBRID / NATIVE APP BUILDS**
+**III. HYBRID / NATIVE APP BUILDS**
 
 [Android Setup](https://github.com/georgemck/developing-with-phonegap/wiki/Android-Setup)
 
@@ -34,7 +34,7 @@ This compilation of resources provides all the information you need to develop n
 [Opening with Xcode](https://github.com/georgemck/developing-with-phonegap/wiki/Opening-an-Hybrid-App-with-Xcode)
 
 
-**ABOUT MAKING HYBRID APPS**
+**IV. ABOUT MAKING HYBRID APPS**
 
 [JS App Architecture](https://github.com/georgemck/developing-with-phonegap/wiki/JS-App-Architecture)
 
@@ -47,11 +47,11 @@ This compilation of resources provides all the information you need to develop n
 [Debugging an App II](https://github.com/georgemck/developing-with-phonegap/wiki/Debugging-an-App-II)
 
 
-**USEFUL RESOURCES**
+**V. USEFUL RESOURCES**
 
 [Web links](https://github.com/georgemck/developing-with-phonegap/wiki/Useful-Resources)
 
 
-**INTEL CROSSWALK PROJECT**
+**VI. INTEL CROSSWALK PROJECT**
 
 [Embedded Browser](https://github.com/georgemck/developing-with-phonegap/wiki/Intel-Crosswalk-Project)
