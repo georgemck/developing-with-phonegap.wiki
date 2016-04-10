@@ -7,7 +7,7 @@
     <div>
         <span style="line-height:1.5;background-color:transparent">
                 <font color="#0000ff" size="2">
-                <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.unveil&amp;hl=en">
+                <a target="_blank" href="https://play.google.com/store/apps/details?id=com.google.android.apps.unveil&amp;hl=en">
                 https://play.google.com/store/apps/details?id=com.google.android.apps.unveil&amp;hl=en
                 </a>
                 </font></span>
