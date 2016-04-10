@@ -2,7 +2,6 @@
 
 <body>
 
-</font></b></div>
     <div style="margin:0px 0px 0px 40px;border:none;padding:0px"><b><font size="2">Install a QR code reader such as Google Goggles (Android only)</font></b></div>
     <div>
         <span style="line-height:1.5;background-color:transparent">
